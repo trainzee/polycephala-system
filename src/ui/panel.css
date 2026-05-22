@@ -1,0 +1,265 @@
+
+.panel {
+  position: fixed;
+  right: 0;
+  top: 0;
+  width: 280px;
+  height: 100vh;
+  overflow-y: auto;
+  background: rgba(0, 0, 0, 0.88);
+  font-family: 'SF Mono', 'Fira Code', 'Fira Mono', Menlo, Consolas, monospace;
+  font-size: 13px;
+  color: #777;
+  padding: 16px 16px 20px;
+  z-index: 10;
+  box-sizing: border-box;
+  user-select: none;
+  border-left: 1px solid #333;
+}
+
+.panel::-webkit-scrollbar {
+  width: 4px;
+}
+.panel::-webkit-scrollbar-track {
+  background: transparent;
+}
+.panel::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 0;
+}
+
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.panel-title {
+  font-size: 14px;
+  color: #aaa;
+  letter-spacing: 0.12em;
+}
+
+.panel-close {
+  color: #555;
+  cursor: pointer;
+  font-size: 13px;
+}
+.panel-close:hover {
+  color: #ccc;
+}
+
+.panel-toggle-show {
+  position: fixed;
+  right: 0;
+  top: 0;
+  z-index: 10;
+  background: rgba(0, 0, 0, 0.7);
+  border: none;
+  border-left: 1px solid #333;
+  border-bottom: 1px solid #333;
+  color: #555;
+  font-family: 'SF Mono', 'Fira Code', 'Fira Mono', Menlo, Consolas, monospace;
+  font-size: 13px;
+  padding: 8px 10px;
+  cursor: pointer;
+}
+.panel-toggle-show:hover {
+  color: #ccc;
+  background: rgba(0, 0, 0, 0.85);
+}
+
+.ascii-rule {
+  color: #333;
+  font-size: 13px;
+  margin: 10px 0;
+  overflow: hidden;
+  line-height: 1;
+}
+
+.section {
+  margin-bottom: 10px;
+}
+
+.section-header {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #666;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  margin-bottom: 10px;
+  padding: 2px 0;
+}
+
+.section-header:hover {
+  color: #aaa;
+}
+
+.section-toggle {
+  color: #555;
+  flex-shrink: 0;
+}
+.section-header:hover .section-toggle {
+  color: #999;
+}
+
+.section-body {
+  padding: 0 2px;
+}
+
+.slider-row {
+  margin-bottom: 14px;
+}
+
+.slider-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 6px;
+}
+
+.slider-label {
+  color: #666;
+  font-size: 13px;
+}
+
+.slider-value {
+  color: #999;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  cursor: text;
+  border-bottom: 1px solid transparent;
+  padding: 0 2px;
+}
+.slider-value:hover {
+  color: #ccc;
+  border-bottom-color: #555;
+}
+
+.slider-value-input {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #555;
+  color: #ccc;
+  font-family: inherit;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  width: 60px;
+  text-align: right;
+  padding: 0 2px;
+  outline: none;
+}
+
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 1px;
+  background: #444;
+  outline: none;
+  cursor: pointer;
+  margin: 0;
+  padding: 0;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 1px;
+  height: 12px;
+  background: #777;
+  border: none;
+  border-radius: 0;
+  cursor: pointer;
+}
+input[type="range"]::-webkit-slider-thumb:hover {
+  background: #ccc;
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 1px;
+  height: 12px;
+  background: #777;
+  border: none;
+  border-radius: 0;
+  cursor: pointer;
+}
+input[type="range"]::-moz-range-track {
+  height: 1px;
+  background: #444;
+  border: none;
+}
+
+.preset-row {
+  margin-bottom: 14px;
+}
+
+.preset-row .slider-header {
+  margin-bottom: 0;
+}
+
+.preset-select {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #444;
+  color: #999;
+  font-family: inherit;
+  font-size: 13px;
+  padding: 2px 0;
+  cursor: pointer;
+  outline: none;
+  -webkit-appearance: none;
+  appearance: none;
+}
+.preset-select:hover {
+  color: #ccc;
+  border-bottom-color: #666;
+}
+
+.preset-select option {
+  background: #111;
+  color: #999;
+}
+
+.panel-button {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  margin-top: 6px;
+  background: transparent;
+  border: 1px solid #333;
+  color: #666;
+  font-family: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  letter-spacing: 0.04em;
+  text-align: center;
+}
+
+.panel-button:hover {
+  border-color: #555;
+  color: #ccc;
+}
+
+.panel-button:active {
+  color: #eee;
+}
+
+.fps-counter {
+  position: fixed;
+  bottom: 10px;
+  left: 10px;
+  padding: 4px 8px;
+  background: rgba(0, 0, 0, 0.88);
+  border: 1px solid #333;
+  font-family: 'SF Mono', 'Fira Code', 'Fira Mono', Menlo, Consolas, monospace;
+  font-size: 11px;
+  color: #777;
+  letter-spacing: 0.04em;
+  pointer-events: none;
+  z-index: 10;
+  user-select: none;
+}
